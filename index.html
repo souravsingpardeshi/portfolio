@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Souravsing Pardeshi | AI Engineer</title>
+    <meta name="description"
+        content="Portfolio of Souravsing Pardeshi, a Software Developer and AI Engineer specializing in Generative AI, LLMs, and RAG Pipelines.">
+
+    <!-- Fonts: Outfit (Modern Sans) & JetBrains Mono (Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons: Phosphor Icons (Script for lightweight, modern icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon (Emoji for now) -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SP<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="cta-btn">Contact Me</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="ph ph-list"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h2 class="greeting">Hello, I'm <span class="highlight">Souravsing Pardeshi</span></h2>
+            <h1 class="headline glitch" data-text="Architecting Intelligence">Architecting <span
+                    class="typing-text">Intelligence</span></h1>
+            <p class="sub-headline">
+                Software Developer & AI Engineer specializing in <span class="highlight-code">Generative AI</span>,
+                <span class="highlight-code">LLM Fine-tuning</span>, and <span class="highlight-code">RAG
+                    Pipelines</span>.
+            </p>
+            <div class="cta-group">
+                <a href="#projects" class="btn primary-btn">View My Work <i class="ph ph-arrow-right"></i></a>
+                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+                <a href="https://github.com/souravsingpardeshi" target="_blank" class="icon-link"><i
+                        class="ph ph-github-logo"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text glass-card">
+                    <p>
+                        I am a highly skilled <strong>AI/Python Developer</strong> with over <strong>3+ years of
+                            experience</strong>
+                        building scalable, production-ready applications. My passion lies in properly leveraging
+                        <strong>Large Language Models (LLMs)</strong> to solve complex business problems.
+                    </p>
+                    <p>
+                        Currently working at <strong>Amdocs</strong>, I have successfully reduced manual effort by 50%
+                        through
+                        intelligent automation pipelines. I specialize in designing end-to-end AI solutions—from prompt
+                        engineering
+                        and fine-tuning to implementing robust RAG pipelines with Vector Databases.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="skills-wrapper">
+
+                <div class="skill-category">
+                    <h3>Generative AI / ML</h3>
+                    <div class="skill-tags">
+                        <span>LLAMA 3.2</span>
+                        <span>Transformers</span>
+                        <span>PyTorch</span>
+                        <span>Agentic AI</span>
+                        <span>LangChain</span>
+                        <span>Prompt Engineering</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data & Retrieval</h3>
+                    <div class="skill-tags">
+                        <span>Vector Databases</span>
+                        <span>RAG Pipelines</span>
+                        <span>Similarity Search</span>
+                        <span>Embeddings</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Development</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>Flask</span>
+                        <span>Spring Boot</span>
+                        <span>React JS</span>
+                        <span>SQL / NoSQL</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional Journey</h2>
+            <div class="timeline">
+
+                <!-- Experience Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">08/2022 – Current</div>
+                    <div class="timeline-content glass-card">
+                        <h3>Software Developer</h3>
+                        <h4>Amdocs, Pune</h4>
+                        <ul>
+                            <li><strong>Generative AI Integration:</strong> Reduced manual effort by 50% via intelligent
+                                automation & LLM pipelines.</li>
+                            <li><strong>Application Development:</strong> Built scalable apps using Python, Flask, and
+                                Spring Boot.</li>
+                            <li><strong>System Design:</strong> Deployed robust production-grade automation utilizing
+                                Python, Java, and Oracle.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">07/2022</div>
+                    <div class="timeline-content glass-card">
+                        <h3>B.Tech: CSE</h3>
+                        <h4>MIT College of Railway Engineering, Barshi</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <i class="ph ph-robot project-icon"></i>
+                        <h3>Data Gathering Agent</h3>
+                    </div>
+                    <p class="project-desc">
+                        An Agentic AI system designed to interpret complex business logic and provide real-time
+                        responses based on dynamic internal configurations.
+                    </p>
+                    <div class="project-tags">
+                        <span>LLM</span>
+                        <span>RAG</span>
+                        <span>LangChain</span>
+                        <span>Vector DB</span>
+                    </div>
+                    <!-- 
+                    <div class="project-links">
+                        <a href="#" class="link-btn">View Details <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                    -->
+                </div>
+
+                <!-- Project Placeholder (Visual balance) -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <i class="ph ph-code project-icon"></i>
+                        <h3>RAG Pipeline System</h3>
+                    </div>
+                    <p class="project-desc">
+                        Private Retrieval-Augmented Generation pipeline utilizing Similarity Search to retrieve relevant
+                        context for a fine-tuned LLAMA 3.2 model.
+                    </p>
+                    <div class="project-tags">
+                        <span>LLAMA 3.2</span>
+                        <span>Python</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-card glass-card">
+                <p>Always open to discussing new opportunities in AI & Software Development.</p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="ph ph-envelope-simple"></i>
+                        <a href="mailto:souravsingp@gmail.com">souravsingp@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph ph-phone"></i>
+                        <span>+91 7028895021</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph ph-map-pin"></i>
+                        <span>Pune, India</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/souravsingpardeshi" target="_blank"><i
+                            class="ph ph-github-logo"></i></a>
+                    <a href="#" target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Souravsing Pardeshi. Built with <i class="ph ph-heart-fill"></i> & Code.</p>
+    </footer>
+
+    <!-- Agent Chat Widget -->
+    <div class="chat-widget">
+        <div class="chat-toggle-btn">
+            <i class="ph ph-chat-teardrop-text"></i>
+        </div>
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="chat-status-dot"></div>
+                <strong>AI Assistant</strong>
+            </div>
+            <div class="chat-body" id="chat-box">
+                <div class="message bot-message">
+                    Hello! I'm Sourav's AI Agent. Ask me about his projects, skills, or experience! 🤖
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Ask something..." autocomplete="off">
+                <button class="send-btn" id="send-btn"><i class="ph ph-paper-plane-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/bg-animation.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/chat-agent.js"></script>
+</body>
+
+</html>
